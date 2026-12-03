@@ -929,7 +929,7 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.r.priority": "優先",
       "s.r.countdown": "倒數",
       "s.r.onlyTheseDays": "只有在這些日子裡",
-      "s.wh.copyKey": "複製鍵",
+      "s.wh.copyKey": "複製金鑰",
       "s.r.enabled": "啟用",
       "s.r.test": "測試",
       "s.r.del": "刪除",
